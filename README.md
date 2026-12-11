@@ -7,13 +7,32 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=A+Portfolio+website+for+myself+)](https://git.io/typing-svg)
 
--# Built with:
+A personal portfolio website showcasing my info and projects
+
+<div align="center">
+
 ![CSS](https://img.shields.io/badge/CSS-639?style=for-the-badge&logo=css&logoColor=fff)
 ![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000)
 
+</div>
+
 ## DEMO 
+![alt text](image.png)
 
-- visit the [website](https://asura-cr.github.io/profile) or download the `index.html` and open locally
 
--# mainly experimented with css to make two unique ones merged together
+## Getting Started
+
+### Dependencies
+- A device that can access a browser 
+
+### Installation / Usage
+- There are 2 ways you can access it:
+  - 1. Visiting the website through your browser either by typing or copy pasting "https://asura-cr.github.io/profile" or by clicking on this [website](https://asura-cr.github.io/profile)
+  - 2. Download the html from the [releases](https://github.com/asura-cr/profile/releases/latest) and open in locally in your browser
+
+## Design Styles Used
+
+- Combining sketchpad type on a brutal box to make a unique type of design
+- Project cards that flip and show a smaall desc and give you links to the repo and the demo
+- A grid type black design
